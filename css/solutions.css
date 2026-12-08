@@ -32,7 +32,12 @@
     padding: 48px;
     border: 1px solid #7955a8;
     border-radius: 24px;
-    background: radial-gradient(ellipse at top right, #493065 0%, #29203e 50%, #211b30 100%);
+    background: radial-gradient(
+      ellipse at top right,
+      #493065 0%,
+      #29203e 50%,
+      #211b30 100%
+    );
   }
 
   & .landing-offer-content {

@@ -3,7 +3,8 @@
   & {
     overflow: hidden;
     position: relative;
-    background: radial-gradient(ellipse at 75% 38%, #302048 0%, transparent 45%), #10101b;
+    background:
+      radial-gradient(ellipse at 75% 38%, #302048 0%, transparent 45%), #10101b;
   }
 
   & .hero-grid {

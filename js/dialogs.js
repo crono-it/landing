@@ -1,18 +1,16 @@
-const dialogs = document.querySelectorAll('.legal-dialog');
+const dialogs = document.querySelectorAll(".legal-dialog");
 
-document.addEventListener('click', event => {
-  const openTrigger = event.target.closest('[data-open-dialog]');
+document.addEventListener("click", (event) => {
+  const openTrigger = event.target.closest("[data-open-dialog]");
 
   if (openTrigger) {
     event.preventDefault();
 
-    const dialog = document.getElementById(
-      openTrigger.dataset.openDialog
-    );
+    const dialog = document.getElementById(openTrigger.dataset.openDialog);
 
     if (!(dialog instanceof HTMLDialogElement)) return;
 
-    const currentDialog = openTrigger.closest('dialog');
+    const currentDialog = openTrigger.closest("dialog");
 
     if (currentDialog?.open) {
       currentDialog.close();
@@ -25,15 +23,15 @@ document.addEventListener('click', event => {
     return;
   }
 
-  const closeTrigger = event.target.closest('[data-close-dialog]');
+  const closeTrigger = event.target.closest("[data-close-dialog]");
 
   if (closeTrigger) {
-    closeTrigger.closest('dialog')?.close();
+    closeTrigger.closest("dialog")?.close();
   }
 });
 
-dialogs.forEach(dialog => {
-  dialog.addEventListener('click', event => {
+dialogs.forEach((dialog) => {
+  dialog.addEventListener("click", (event) => {
     if (event.target === dialog) {
       dialog.close();
     }
